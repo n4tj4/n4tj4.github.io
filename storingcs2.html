@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>cs2storing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Counter-Strike 2 storing</h1>
+    <p>Status van onze gameservers</p>
+</header>
+
+<nav>
+    <a href="#status">Status</a>
+    <a href="#incidenten">Incidenten</a>
+    <a href="infrastructuur.html">Infrastructuur</a>
+    <a href="#melden">Storing melden</a>
+</nav>
+
+<main>
+
+<section id="status">
+    <h2>Server status</h2>
+
+    <div class="container">
+
+        <article class="server">
+            <h3>Login & Authenticatie</h3>
+            <p class="online">Online</p>
+        </article>
+
+        <article class="server">
+            <h3>Matchmaking</h3>
+            <p class="onderhoud">Vertraagde matchmaking</p>
+        </article>
+
+        <article class="server">
+            <h3>Game Servers</h3>
+            <p class="online">Online</p>
+        </article>
+
+        <article class="server">
+            <h3>Voice Chat</h3>
+            <p class="online">Online</p>
+        </article>
+
+        <article class="server">
+            <h3>In-game Store</h3>
+            <p class="offline">Offline</p>
+        </article>
+
+        <article class="server">
+            <h3>Anti-Cheat</h3>
+            <p class="online">Online</p>
+        </article>
+
+        <article class="server">
+            <h3>Updates</h3>
+            <p class="online">Online</p>
+        </article>
+
+    </div>
+</section>
+
+
+<section id="incidenten">
+    <h2>Incidenten</h2>
+
+    <h3>Wat doen we om het probleem op te lossen?</h3>
+
+    <ol>
+        <li>We zoeken naar de fout.</li>
+        <li>We zetten een andere server aan.</li>
+        <li>We starten de database opnieuw.</li>
+        <li>We controleren of alles weer werkt.</li>
+    </ol>
+
+    <h3>Recente systeemlogs</h3>
+
+    <ul class="logs">
+        <li>[14:12] EU-West heeft hoge ping.</li>
+        <li>[14:15] In-game Store is offline.</li>
+        <li>[14:18] Backup-server is gestart.</li>
+        <li>[14:22] Database is opnieuw gestart.</li>
+        <li>[14:25] Servers worden gecontroleerd.</li>
+    </ul>
+</section>
+
+
+<section id="melden">
+    <h2>Meld een storing</h2>
+
+    <form>
+
+        <label for="email">E-mailadres:</label>
+        <input type="email" id="email" required>
+
+        <label for="probleem">Vermeld uw probleem:</label>
+        <textarea id="probleem" rows="5"></textarea>
+
+        <button type="submit" class="verstuur">
+            Verzenden
+        </button>
+
+        <button type="reset" class="wissen">
+            Wissen
+        </button>
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>Counter-Strike 2 - 2026</p>
+</footer>
+
+</body>
+</html>

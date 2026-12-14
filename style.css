@@ -1,0 +1,164 @@
+
+/* Kleuren van de website */
+:root {
+    --achtergrond: #88877f;
+    --kaart: #3304f0;
+    --online: green;
+    --onderhoud: orange;
+    --offline: red;
+}
+
+/* Algemene opmaak */
+body {
+    background-color: var(--achtergrond);
+    color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Bovenkant */
+header {
+    background-color: #24d350;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Menu */
+nav {
+    background-color: var(--kaart);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Inhoud */
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #0a090a;
+}
+
+/* Serverkaarten */
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.server {
+    background-color: var(--kaart);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+.online {
+    color: var(--online);
+}
+
+.onderhoud {
+    color: var(--onderhoud);
+}
+
+.offline {
+    color: var(--offline);
+}
+
+/* Systeemlogs */
+.logs li {
+    background-color: var(--kaart);
+    padding: 12px;
+    margin: 8px;
+    border-left: 4px solid rgb(48, 24, 237);
+}
+
+.logs li:hover {
+    background-color: #35415c;
+}
+
+/* Formulier */
+form {
+    background-color: var(--kaart);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid purple;
+    outline: none;
+}
+
+/* Knoppen */
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.verstuur {
+    background-color: green;
+    color: white;
+}
+
+.verstuur:hover {
+    background-color: darkgreen;
+}
+
+.verstuur:active {
+    background-color: black;
+}
+
+.wissen {
+    background-color: gray;
+    color: white;
+}
+
+.wissen:hover {
+    background-color: darkgray;
+}
+
+.wissen:active {
+    background-color: black;
+}
+
+/* Infrastructuur afbeeldingen */
+.server img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.server img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Onderkant */
+footer {
+    background-color: var(--kaart);
+    text-align: center;
+    padding: 15px;
+}
+
